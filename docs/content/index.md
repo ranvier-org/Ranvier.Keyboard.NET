@@ -35,4 +35,4 @@ Start with [Installation & packages](guide/introduction.md), then explore:
 - [Unicode, C0 & graphemes](guide/unicode-and-graphemes.md): ECMA-48 `C0Control` scanners, `UnicodeChar` bracket/quote/word classification, and Unicode UAX #29 `Grapheme` cluster stepping and case transforms.
 - [DOM & Ranvier.View adapter](guide/dom-and-view-integration.md): decoding `Ranvier.Dom.KeyboardEvent` across native `Ranvier.View.WebCore` and browser `fickl` targets with shared source code.
 
-The [repository](https://github.com/ranvier-org/Ranvier.Keyboard) contains the core library, the native and Fable DOM adapters, and the `.NET`, `fickl`, and NativeAOT test suites.
+The [repository](https://github.com/ranvier-org/Ranvier.Keyboard.NET) contains the core library, the native and Fable DOM adapters, and the `.NET`, `fickl`, and NativeAOT test suites.
